@@ -1,0 +1,8 @@
+node_modules/
+/frontend/node_modules/
+/backend/edge-functions/create-task/node_modules/
+.env.local
+.env
+dist/
+.next/
+*.log
